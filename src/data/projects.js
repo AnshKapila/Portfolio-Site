@@ -106,8 +106,8 @@ const allProjects = [
         detailImage2: fitnessChampionDetail2,
         outcomeHeading: "Outcomes and Current Progress",
         outcomeDescription: "The product reached a fully clickable prototype stage covering the complete trainer flow across ten screens, a desktop owner dashboard with sidebar navigation and real time pending review management, a marketing led landing page with role based login, and a shareable client facing report card that requires no login to view. Every screen was built using a design system we defined from scratch, with a master prompt and PRD document that allowed us to move from design decisions directly into AI assisted prototyping without losing consistency across the product. The report card itself, with eight defined content zones including an AI generated recommendation, a motivational fitness tier, exercise scores with visual indicators, and a success story from a similar member, represents the core value the product delivers and the primary reason a trial member would choose to join the gym.\n\nThe current focus is connecting the prototype to a live Supabase backend, integrating a real AI provider to replace the dummy recommendation text with genuinely personalised output, and preparing the product for its first pilot with three to five independent gyms in India. The transformation this product offers is straightforward. It takes a gym trial session that currently ends with nothing and turns it into a structured, professional, and personalised experience that gives the member something to take home, gives the trainer credibility, and gives the owner visibility, control, and data without adding to their workload. The mission is to bring a Cult.fit level trial experience to every independent gym in India without the expensive equipment, the enterprise software, or the complexity that makes tools like this inaccessible to the gyms that need them most.",
-        buttonText: "Coming Soon",
-        buttonLink: "#",
+        buttonText: "View Prototype",
+        buttonLink: "https://gymchamp.vercel.app/",
         bannerImage: fitnessChampionBanner
     },
     {
