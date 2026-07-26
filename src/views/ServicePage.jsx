@@ -200,16 +200,18 @@ export function ServicePage() {
         </Link>
       </div>);
     }
+    
     // Curate structured details based on slug
     const details = serviceDetails[service.slug] || serviceDetails['websites-platforms'];
+    
     // Filter projects dynamically based on whitelists for a true bespoke feel
     const serviceProjects = useMemo(() => {
         if (service.slug === 'websites-platforms') {
-            const allowedSlugs = ["theforwardorg", "sulipsa-choudhury-personal-website", "fityard", "metline", "spatialdigest", "ezinore", "eqologiq"];
+            const allowedSlugs = ["fitnesschampion", "theforwardorg", "sulipsa-choudhury-personal-website", "fityard", "metline", "spatialdigest", "ezinore", "eqologiq"];
             return projects.filter(p => allowedSlugs.includes(p.slug));
         }
         if (service.slug === 'product-ux-design') {
-            const allowedSlugs = ["clickpick", "vigorx", "ezinore", "eqologiq"];
+            const allowedSlugs = ["fitnesschampion", "clickpick", "vigorx", "ezinore", "eqologiq"];
             return projects.filter(p => allowedSlugs.includes(p.slug));
         }
         if (service.slug === 'brand-visual-identity') {
@@ -217,11 +219,12 @@ export function ServicePage() {
             return projects.filter(p => allowedSlugs.includes(p.slug));
         }
         if (service.slug === 'ai-content-growth-systems') {
-            const allowedSlugs = ["theforwardorg", "bergaria-luxury", "fityard", "metline"];
+            const allowedSlugs = ["fitnesschampion", "theforwardorg", "bergaria-luxury", "fityard", "metline"];
             return projects.filter(p => allowedSlugs.includes(p.slug));
         }
         return [];
     }, [service.slug]);
+
     // Compute final showcase images dynamically
     const showcaseImages = useMemo(() => {
         let images = [];
