@@ -5,6 +5,11 @@ import Link from 'next/link';
 import { ArrowUpRight } from "lucide-react";
 import { cn } from "../lib/utils";
 import { services as servicesData } from "../data/services";
+import offerWebsitesImg from '../assets/images/offer_websites_platforms.jpg';
+import offerProductUxImg from '../assets/images/offer_product_ux_design.jpg';
+import offerBrandVisualImg from '../assets/images/offer_brand_visual_identity.jpg';
+import offerAiContentImg from '../assets/images/offer_ai_content_growth.jpg';
+
 export function ServicesSection() {
     const [activeIndex, setActiveIndex] = useState(0);
     const services = servicesData.map((s, idx) => {
@@ -12,19 +17,19 @@ export function ServicesSection() {
         const uiProps = [
             {
                 bulletColor: "bg-blue-400",
-                imageSrc: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop",
+                imageSrc: offerWebsitesImg.src || offerWebsitesImg,
             },
             {
                 bulletColor: "bg-emerald-400",
-                imageSrc: "https://images.unsplash.com/photo-1604871000636-074fa5117945?q=80&w=1200&auto=format&fit=crop",
+                imageSrc: offerProductUxImg.src || offerProductUxImg,
             },
             {
                 bulletColor: "bg-purple-400",
-                imageSrc: "https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?q=80&w=1200&auto=format&fit=crop",
+                imageSrc: offerBrandVisualImg.src || offerBrandVisualImg,
             },
             {
                 bulletColor: "bg-pink-400",
-                imageSrc: "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=1200&auto=format&fit=crop",
+                imageSrc: offerAiContentImg.src || offerAiContentImg,
             },
         ];
         return {

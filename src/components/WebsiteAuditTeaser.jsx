@@ -25,11 +25,6 @@ export function WebsiteAuditTeaser() {
       <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 lg:gap-24 items-center">
         {/* Left column: Headings and copy */}
         <div className="lg:w-7/12 space-y-6">
-          <motion.div initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-50px' }} transition={{ duration: 0.8 }} className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 text-zinc-300 text-xs font-semibold tracking-wider uppercase font-mono">
-            <MonitorSearchIcon className="w-3.5 h-3.5 text-zinc-400"/>
-            Website Audit
-          </motion.div>
-
           <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-50px' }} transition={{ duration: 0.8, delay: 0.1 }} className="text-4xl md:text-5xl lg:text-6xl font-heading italic tracking-tight leading-tight text-white">
             Is your website quietly <span className="text-[#F24E1E] font-sans not-italic font-medium">leaking customers?</span>
           </motion.h2>

@@ -330,17 +330,6 @@ export function ServicePage() {
           {/* Hero Section */}
           <div className="mb-24 md:mb-32 relative" id="service-hero">
             <div className="max-w-4xl">
-              <FadeIn delayMs={100} durationMs={800}>
-                <div className="flex items-center gap-3 mb-6">
-                  <div className={`w-10 h-10 rounded-xl ${themeAccents.circleBg} flex items-center justify-center border`} id="hero-badge-icon-box">
-                    {themeAccents.heroIcon}
-                  </div>
-                  <span className="text-xs font-mono uppercase tracking-[0.25em] text-gray-400 font-bold block">
-                    {details.subtitle}
-                  </span>
-                </div>
-              </FadeIn>
-              
               <FadeIn delayMs={200} durationMs={800}>
                 <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading italic tracking-tight mb-8 leading-[1.05] text-white">
                   {service.title}

@@ -4,7 +4,7 @@
   --font-sans: "Inter", sans-serif;
   --font-body: "Inter", sans-serif;
   --font-heading: "Instrument Serif", serif;
-  --animate-marquee: marquee 30s linear infinite;
+  --animate-marquee: marquee 25s linear infinite;
   --tracking-tight: -0.0225em;
   --tracking-tighter: -0.045em;
 }

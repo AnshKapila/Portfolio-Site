@@ -1,6 +1,6 @@
-import foundersImg from '../assets/images/regenerated_image_1780410884007.webp';
-import growingBusinessesImg from '../assets/images/regenerated_image_1780410885816.webp';
-import teamsLackingDirectionImg from '../assets/images/regenerated_image_1780410886810.webp';
+import foundersImg from '../assets/images/who_we_help_founders.jpg';
+import growingBusinessesImg from '../assets/images/who_we_help_growing_businesses.jpg';
+import teamsLackingDirectionImg from '../assets/images/who_we_help_teams_lacking_direction.jpg';
 export function WhoWeHelpSection() {
     const pillars = [
         {

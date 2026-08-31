@@ -16,13 +16,6 @@ export function WorkSection() {
           <div className="flex flex-col relative w-full pb-[10vh]">
             {/* Header Content */}
             <div className="pt-10 mb-16 lg:mb-24">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[#F24E1E]/30 bg-[#F24E1E]/10 mb-6">
-                <FolderKanban className="w-3.5 h-3.5 text-[#F24E1E]"/>
-                <span className="text-[11px] font-bold uppercase tracking-widest text-[#F24E1E]">
-                  Our Transformations
-                </span>
-              </div>
- 
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading italic tracking-tight mb-6 text-white">
                 Featured Work. <br className="hidden lg:block"/>
                 <span className="text-[#F24E1E] not-italic font-sans font-medium">

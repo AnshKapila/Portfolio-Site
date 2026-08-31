@@ -23,7 +23,7 @@ export function LogosSection() {
           {/* Create 4 sets of the logos so they span ultra wide monitors before looping resets */}
           {[1, 2, 3, 4].map((set) => (<div key={set} className="flex shrink-0 animate-marquee items-center" aria-hidden={set > 1 ? "true" : undefined}>
               {logos.map((logo, idx) => (<div key={`${set}-${logo.name}-${idx}`} className="flex justify-center items-center w-40 sm:w-48 md:w-56 shrink-0">
-                  <img src={logo.src?.src || logo.src} referrerPolicy="no-referrer" alt={logo.name} className="h-12 sm:h-14 md:h-16 w-auto max-w-[140px] md:max-w-[180px] object-contain opacity-60 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300 pointer-events-auto"/>
+                  <img src={logo.src?.src || logo.src} referrerPolicy="no-referrer" alt={logo.name} className="h-12 w-auto max-w-[140px] md:max-w-[180px] object-contain opacity-60 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-300 pointer-events-auto"/>
                 </div>))}
             </div>))}
         </div>
