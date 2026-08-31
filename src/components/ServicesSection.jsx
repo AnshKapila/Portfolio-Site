@@ -56,7 +56,7 @@ export function ServicesSection() {
             What We Offer
           </h3>
 
-          <div className="flex flex-col mb-16">
+          <div className="flex flex-col">
             {services.map((service, i) => {
             const isActive = activeIndex === i;
             const isExpanded = isActive;
@@ -71,13 +71,24 @@ export function ServicesSection() {
 
                   <AnimatePresence>
                     {isExpanded && (<motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.3, ease: "easeInOut" }} className="overflow-hidden">
-                        <div className="pt-5 pb-3">
+                        <div className="pt-5 pb-6 space-y-6">
                           <ul className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-gray-300 font-light">
                             {service.subItems.map((sub, idx) => (<li key={idx} className="flex items-center gap-2">
                                 <span className={cn("w-2 h-2 rounded-full", service.bulletColor)}/>
                                 {sub}
                               </li>))}
                           </ul>
+
+                          <p className="text-lg font-light leading-relaxed text-gray-400 max-w-lg">
+                            {service.description}
+                          </p>
+
+                          <div className="pt-2">
+                            <Link href={`/services/${service.slug}`} className="bg-white text-black px-6 py-3 rounded-lg font-medium text-sm hover:bg-gray-200 transition-colors inline-flex items-center gap-2 self-start group/btn">
+                              Explore Service
+                              <ArrowUpRight className="w-4 h-4 opacity-70 group-hover/btn:opacity-100 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"/>
+                            </Link>
+                          </div>
                         </div>
                       </motion.div>)}
                   </AnimatePresence>
@@ -93,24 +104,6 @@ export function ServicesSection() {
                     }} style={{ width: "35%" }}/>)}
                 </div>);
         })}
-          </div>
-
-          {/* Bottom Dynamic Section */}
-          <div className="min-h-[200px]">
-            <AnimatePresence mode="wait">
-              <motion.div key={activeIndex} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.3 }} className="flex flex-col">
-                <h4 className="text-2xl font-medium mb-3 text-white tracking-tight">
-                  {services[activeIndex].heading}
-                </h4>
-                <p className="text-lg font-light leading-relaxed text-gray-400 max-w-lg mb-8">
-                  {services[activeIndex].description}
-                </p>
-                <Link href={`/services/${services[activeIndex].slug}`} className="bg-white text-black px-6 py-3 rounded-lg font-medium text-sm hover:bg-gray-200 transition-colors inline-flex items-center gap-2 self-start group/btn">
-                  Explore Service
-                  <ArrowUpRight className="w-4 h-4 opacity-70 group-hover/btn:opacity-100 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"/>
-                </Link>
-              </motion.div>
-            </AnimatePresence>
           </div>
         </div>
       </div>
