@@ -1,4 +1,7 @@
 
+import furrytailHero from '../assets/images/furrytail_hero.png';
+import theroadsidesHero from '../assets/images/theroadsides_hero.png';
+import anshAnchoringHero from '../assets/images/ansh_anchoring_hero.png';
 import eqologiq1 from '../assets/images/eqologiq_1.jpg';
 import eqologiq2 from '../assets/images/eqologiq_2.jpg';
 import eqologiqNew1 from '../assets/images/eqologiq_new_1.jpg';
@@ -90,6 +93,66 @@ export { damacBanner, damacDetail1, damacDetail2, damacCover, forwardOrgCover, f
 // Export new manual SVG placeholders to make them easily referenceable/replaceable
 clickpickCover, clickpickDetail1, clickpickDetail2, clickpickBanner, spatialdigestCover_img, spatialdigestCover, spatialdigestDetail1, spatialdigestDetail2, spatialdigestBanner, spatialdigestCitySkyline, metlineCover, metlineDetail1, metlineDetail2, metlineBanner, fityardCover, fityardDetail1, fityardDetail2, fityardBanner, vigorxCover, vigorxDetail1, vigorxDetail2, vigorxBanner, ezinoreCover, ezinoreDetail1, ezinoreDetail2, ezinoreBanner, ezinoreLogo, spatialDigestLogo, metlineLogo };
 const allProjects = [
+    {
+        slug: "furrytail",
+        title: "Furrytail",
+        tags: ["Web Design", "D2C Ecommerce", "UX Design", "Brand Strategy", "Pet Care"],
+        coverImage: furrytailHero,
+        listTitle: "Natural Pet Grooming D2C • Web Design & Ecommerce",
+        listSubtitle: "",
+        seoTitle: "Furrytail — Natural Pet Grooming D2C Web Design Case Study | Intent Studios",
+        seoDescription: "How Intent Studios designed Furrytail's D2C ecommerce website for 99.5% natural-origin dog and cat grooming products in India, built around radical ingredient transparency.",
+        seoKeywords: ["Furrytail", "natural pet grooming India", "D2C pet care ecommerce web design", "dog and cat shampoo website", "ISO 16128 pet grooming", "Intent Studios"],
+        overviewHeading: "Project Overview",
+        overviewDescription: "Furrytail is an Indian direct-to-consumer pet care brand formulating 99.5% natural-origin, probiotic-preserved grooming products for dogs and cats. In a pet grooming market crowded with vague 'herbal' claims and hidden synthetic surfactants, Furrytail set out to build a brand around radical ingredient transparency—listing every single ingredient by name under ISO 16128-2 standards and formulating alongside veterinarians.\n\nIntent Studios led the end-to-end web design and digital storefront architecture for furrytailjoy.com. Rather than building a generic e-commerce template, we designed an editorial D2C shopping experience that educates Indian pet parents, builds clinical trust through vet-authored insights and clear exclusions, and guides shoppers smoothly to the right shampoo, dry foam, paw cleaner, or ritual bundle for their pet.",
+        strategyHeading: "Strategy, Design & SEO Execution",
+        strategyDescription1: "To match Furrytail's calm, ingredient-first philosophy, we paired warm alabaster and linen surfaces (#F8F5F1, #EDE7DF) with muted sage-olive and dark charcoal contrast bands (#3B3A38), anchored by Cormorant serif display headings and crisp Inter UI typography. Every section was structured to turn skepticism into confidence—starting with a clear hero promise ('Nothing your pet doesn't need') and flowing into the interactive 'Nothing List' exclusion matrix, ISO 16128-2 transparency breakdown, and four purpose-driven care pillars (Ritual, Defense, Remedy, Refresh).",
+        strategyDescription2: "From a conversion and search visibility standpoint, we structured dedicated collection pathways for Dog Care, Cat Care, Travel Essentials, and Curated Bundles alongside a 2-step 'Find Your Product' quiz and vet-authored grooming guides in The Journal. Semantic heading hierarchy, structured product and FAQ architecture, and natural integration of high-intent pet care keywords—such as natural dog shampoo India, cat grooming essentials, anti-tick vetiver spray, and probiotic pet care—give the platform strong organic discoverability across both traditional search and AI-assisted product discovery.",
+        outcomeHeading: "Outcome & Experience Impact",
+        outcomeDescription: "The launched Furrytail storefront brings together 7 core grooming formulations and 12 curated ritual bundles inside a cohesive, mobile-first D2C experience. Customers can explore ingredient stories, compare formulations without guesswork, watch real pet routine reels, and check out with clear pan-India delivery and 7-day return assurances.\n\nBy uniting editorial storytelling, veterinary credibility, and friction-free e-commerce UX, the web design positions Furrytail as a category-defining natural pet grooming brand in India.",
+        buttonText: "View Website",
+        buttonLink: "https://furrytailjoy.com/"
+    },
+    {
+        slug: "theroadsides",
+        title: "The Roadsides",
+        tags: ["Web Design", "Non-Profit & Civic", "UX Design", "Editorial Strategy", "Sustainability"],
+        coverImage: theroadsidesHero,
+        listTitle: "Urban Environmental NGO • Civic Impact Web Design",
+        listSubtitle: "",
+        seoTitle: "The Roadsides — Urban Environmental NGO Web Design Case Study | Intent Studios",
+        seoDescription: "Web design and digital storytelling for The Roadsides (Vibrant Walkable Roadsides Foundation), an urban environmental NGO making India's roadsides walkable, green, and clean.",
+        seoKeywords: ["The Roadsides", "urban environmental NGO India", "Faridabad tree plantation initiative", "Section 8 non-profit web design", "civic sustainability platform", "Intent Studios"],
+        overviewHeading: "Project Overview",
+        overviewDescription: "The Roadsides—registered as the Vibrant Walkable Roadsides Foundation, a Section 8 non-profit in Faridabad, Haryana—is an urban environmental initiative dedicated to making India's roadsides walkable, green, and clean. Founded by Seema Chowdhry Dhawan, the organization bridges everyday civic action, year-round sapling nurturing, roadside cleanups, and sustainability education.\n\nIntent Studios designed the complete web presence for theroadsides.co.in to transform an early-stage grassroots movement into a credible, transparent civic platform capable of inspiring local volunteers, engaging individual donors, and opening conversations with corporate CSR and advisory partners.",
+        strategyHeading: "Strategy, Design & SEO Execution",
+        strategyDescription1: "Most NGO websites feel dated, cluttered, or overly bureaucratic. We crafted a grounded editorial visual language that pairs warm alabaster canvases with deep charcoal contrast sections (#1E201D) and energetic chartreuse-lime accents (#B8E028) symbolizing living urban greenery. A full-bleed sunlit hero with a sapling emerging from roadside cobblestones immediately anchors the mission, while a scroll-reactive sticky header keeps participation links accessible at every point on the page.",
+        strategyDescription2: "We organized the information architecture around clear trust and action pathways: profiling the founder's credentials and recognition (UN Environment Programme, CEO India Magazine, Advaita Awards), showcasing her illustrated habit book 'Baby Steps to Green Revolution', and surfacing on-ground gallery proof and field insights before inviting visitors to act. Each involvement route—Donate, Volunteer, and Partner With Us—is framed with dedicated civic impact, community, and CSR collaboration context, supported by clean semantic markup targeting urban sustainability, roadside greenery, and Faridabad environmental volunteer searches.",
+        outcomeHeading: "Outcome & Digital Foundation",
+        outcomeDescription: "The Roadsides website gives the foundation a clear, authoritative home that communicates real on-ground consistency without overstating scale. Supporters can read field stories, explore the 20 daily environmental habits book on Amazon, inspect ground-work galleries, and connect directly for volunteering or CSR partnerships.\n\nThe modular Next.js web design provides a scalable editorial foundation as the initiative expands sector by sector across Faridabad and urban India.",
+        buttonText: "View Website",
+        buttonLink: "https://theroadsides.co.in/"
+    },
+    {
+        slug: "ansh-kapila-anchoring",
+        title: "Ansh Kapila — Model & Anchor",
+        tags: ["Web Design", "Personal Brand", "Portfolio Website", "Model & Anchor", "Editorial UX"],
+        coverImage: anshAnchoringHero,
+        listTitle: "Model & Anchor Personal Portfolio Website",
+        listSubtitle: "",
+        seoTitle: "Ansh Kapila — Model & Anchor Personal Portfolio Web Design | Intent Studios",
+        seoDescription: "Editorial web design for Ansh Kapila's model, event host, and anchor personal portfolio website—built for corporate event organisers, brands, and commercial campaigns in India.",
+        seoKeywords: ["Ansh Kapila anchor", "event host portfolio website", "commercial model personal website", "corporate event emcee New Delhi", "brand representative portfolio web design", "Intent Studios"],
+        overviewHeading: "Project Overview",
+        overviewDescription: "Built as a dedicated model and anchor personal portfolio website for Ansh Kapila—an event host, anchor, commercial model, and brand representative based in New Delhi, India—this platform was designed specifically for event organisers, marketing teams, and casting directors hiring for high-stakes live experiences.\n\nWith stage and brand credits spanning Microsoft AI Tour, Toyota at Bharat Mobility Global Expo, Delhi Investor Summit, Wizcraft's The Udaipur Collection, and 5,000+ attendee university festivals, the goal was to replace scattered social links with a singular, commanding digital portfolio and media kit.",
+        strategyHeading: "Strategy, Design & SEO Execution",
+        strategyDescription1: "We adopted a high-contrast dark editorial aesthetic (#0a0a0a) pairing bold, condensed Bebas Neue uppercase display typography with clean Inter body copy and monochrome-to-color hover photography. The full-viewport hero immediately establishes positioning—'ANSH KAPILA — HOST & PRESENTER'—over an atmospheric night portrait, followed by a curated 'Stages I have shared' showcase and vertical 9:16 hosting reels that let organisers evaluate stage presence, voice pacing, and crowd command in motion.",
+        strategyDescription2: "To serve both event booking and commercial modelling inquiries, the architecture separates Selected Highlights, a filterable 14-item Portfolio across Event Hosting, Brand Representation, Commercial & Modelling, and Public Speaking, and an About & Media Kit hub. We structured page copy and metadata around high-intent industry keywords—including event host, anchor, brand representative, commercial model, corporate events, product launches, and panel moderation across New Delhi and India—paired with direct WhatsApp and Media Kit conversion paths.",
+        outcomeHeading: "Outcome & Booking Readiness",
+        outcomeDescription: "The personal portfolio website presents Ansh Kapila with editorial poise and immediate booking clarity. Organisers can review past brand engagements, watch live anchoring reels, filter portfolio appearances by category, and initiate a booking conversation in one click.\n\nAs a flagship personal brand web design, it demonstrates how intentional typography, motion restraint, and clear positioning turn a multi-disciplinary talent profile into a high-trust booking engine.",
+        buttonText: "View Website",
+        buttonLink: "https://ansh-anchoring.vercel.app/"
+    },
     {
         slug: "fitnesschampion",
         title: "Fitness Champion",
